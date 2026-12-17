@@ -5,7 +5,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-st.set_page_config(page_title="Risiko Saham TLKM", page_icon="📡", layout="wide")
+st.set_page_config(page_title="Resiko Saham TLKM", page_icon="📡", layout="wide")
 NEW = tuple(int(x) for x in st.__version__.split(".")[:2]) >= (1, 50)
 FULL = {"width": "stretch"} if NEW else {"use_container_width": True}
 
@@ -82,7 +82,7 @@ df = load()
 last = df.iloc[-1]
 price = f"Rp{last.Close:,.0f}".replace(",", ".")
 
-st.markdown(f'<div class="hero"><div>Gejolak TLKM datang bergerombol,<br>dan redanya pelan.</div>'
+st.markdown(f'<div class="hero"><div>Gejolak TLKM datang bergerombol<br>dan redanya pelan</div>'
             f'<p>Analisis risiko saham Telkom Indonesia, {df.Date.iloc[0]:%d/%m/%Y} sampai {last.Date:%d/%m/%Y}</p></div>',
             unsafe_allow_html=True)
 
